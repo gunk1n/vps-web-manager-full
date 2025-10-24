@@ -1,0 +1,37 @@
+{
+  "id": null,
+  "title": "WG Admin Overview",
+  "panels": [
+    {
+      "type": "stat",
+      "title": "Total users",
+      "targets": [
+        {
+          "expr": "wg_users_total",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "Active users",
+      "targets": [
+        {
+          "expr": "wg_users_active",
+          "refId": "B"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "Expired users",
+      "targets": [
+        {
+          "expr": "wg_users_expired",
+          "refId": "C"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 16
+}

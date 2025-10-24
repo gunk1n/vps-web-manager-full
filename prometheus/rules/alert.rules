@@ -1,0 +1,10 @@
+groups:
+- name: wg_alerts
+  rules:
+  - alert: NoExportedUsers
+    expr: wg_users_total == 0
+    for: 5m
+    labels:
+      severity: warning
+    annotations:
+      summary: "No users in database"

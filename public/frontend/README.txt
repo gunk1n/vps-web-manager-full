@@ -1,0 +1,1 @@
+Frontend files extracted from provided pixel-zone.zip. Serve static files from /frontend/ path.

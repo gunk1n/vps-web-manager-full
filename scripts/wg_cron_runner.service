@@ -1,0 +1,13 @@
+[Unit]
+Description=WG Admin Cron Runner
+After=network.target mariadb.service
+
+[Service]
+Type=simple
+User=root
+ExecStart=/usr/bin/php /opt/wg-admin/scripts/cron_runner.php
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
